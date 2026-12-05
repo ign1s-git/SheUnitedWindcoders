@@ -1,0 +1,32 @@
+# секреты
+.env
+credentials.json
+token.json
+
+# данные бота
+db.json
+files/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# сессия юзербота = полный доступ к аккаунту
+*.session
+*.session-journal
+db.json.lock
+db.json.tmp
+
+# локальное хранилище документов
+local_storage/
+
+# реестры документов (отдельно для local и google)
+db_*.json
+db_*.json.lock
+db_*.json.tmp
+
+# macOS
+.DS_Store
+*.tmp
